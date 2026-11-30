@@ -13,12 +13,12 @@ Este repositorio contiene **solo la APK firmada de la app cliente**, su SHA-256 
 
 ## Descarga segura
 
-1. Descarga `app-release.apk` desde **Releases** (no desde enlaces de terceros).
+1. Descarga `SimpleNegocio-v2.1.0.apk` desde **Releases** (no desde enlaces de terceros).
 2. Verifica el SHA-256 publicado en el release y en `version.json`.
 3. Comprueba la firma antes de instalar:
 
 ```bash
-apksigner verify --print-certs app-release.apk
+apksigner verify --print-certs SimpleNegocio-v2.1.0.apk
 ```
 
 Huella SHA-256 del certificado de firma:
@@ -27,14 +27,14 @@ Huella SHA-256 del certificado de firma:
 72:E4:0C:F9:15:B0:BC:1E:D9:8A:51:D3:70:56:D2:E2:38:E7:F9:CD:FC:83:0F:A4:C5:14:C6:3E:19:E5:B2
 ```
 
-La descarga pública **no activa una licencia**. La prueba de 10 días y los planes se
+La descarga pública **no activa una licencia**. La prueba de 15 días y los planes se
 controlan dentro de la app; la licencia de pago se entrega por el bot oficial.
 
 ## Enlaces oficiales
 
 - Releases: https://github.com/anyelolordmerab-maker/simple-negocio-descargas/releases/latest
 - Web: https://aflyxcorp.pages.dev
-- Bot de licencias: https://t.me/ConfiturasAflyx_bot
+- Bot de licencias: https://t.me/SimpleNegocio_bot
 
 Si un enlace no coincide con esta huella, **no instales** y repórtalo en
 `SECURITY.md`.
