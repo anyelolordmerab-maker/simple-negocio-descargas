@@ -1,0 +1,17 @@
+# Seguridad: nunca subir al repo de descargas
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.env
+*.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+.wrangler/
+node_modules/
