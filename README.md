@@ -13,12 +13,12 @@ Este repositorio contiene **solo la APK firmada de la app cliente**, su SHA-256 
 
 ## Descarga segura
 
-1. Descarga `SimpleNegocio-v91.apk` desde **Releases** (no desde enlaces de terceros).
+1. Descarga `SimpleNegocio-v92.apk` desde **Releases** (no desde enlaces de terceros).
 2. Verifica el SHA-256 publicado en el release y en `version.json`.
 3. Comprueba la firma antes de instalar:
 
 ```bash
-apksigner verify --print-certs SimpleNegocio-v91.apk
+apksigner verify --print-certs SimpleNegocio-v92.apk
 ```
 
 Huella SHA-256 del certificado de firma:
@@ -38,3 +38,5 @@ controlan dentro de la app; la licencia de pago se entrega por el bot oficial.
 
 Si un enlace no coincide con esta huella, **no instales** y repórtalo en
 `SECURITY.md`.
+
+- v92: el PIN de apertura es opt-in; solo se pide si se configura en Ajustes.
